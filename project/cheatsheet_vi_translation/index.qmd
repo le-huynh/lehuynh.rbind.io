@@ -1,5 +1,5 @@
 ---
-title: "Unlocking R's Power"
+title: "Unlocking R's power"
 description: "Translating R Cheatsheets into Vietnamese"
 image: proj_cheatsheet_cover.png
 order: 5

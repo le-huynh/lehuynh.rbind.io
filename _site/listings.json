@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/blog/data-collection.html",
       "/blog/bookmark-collection.html",
       "/blog/viz-map-terrain/index.html",
       "/blog/viz-map-elevation/index.html",

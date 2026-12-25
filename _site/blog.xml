@@ -9,8 +9,76 @@
 <link>https://lehuynh.rbind.io/blog.html</link>
 <atom:link href="https://lehuynh.rbind.io/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.10.18</generator>
-<lastBuildDate>Fri, 30 Oct 2026 17:27:50 GMT</lastBuildDate>
+<generator>quarto-1.10.19</generator>
+<lastBuildDate>Fri, 25 Dec 2026 04:40:54 GMT</lastBuildDate>
+<item>
+  <title>data collection</title>
+  <link>https://lehuynh.rbind.io/blog/data-collection.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>A collection of public data sources for environmental exposures, climate, air quality, social vulnerability, healthcare, and population characteristics.</p>
+<hr>
+<section id="environmental-factors" class="level3">
+<h3 class="anchored" data-anchor-id="environmental-factors">Environmental factors</h3>
+<ul>
+<li><a href="https://mesonet.agron.iastate.edu/request/download.phtml?network=AWOS">Station data (ASOS)</a> — Iowa Environmental Mesonet: ASOS/AWOS data download</li>
+<li><a href="https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land?tab=overview">ERA5-Land</a> — Copernicus Climate Data Store</li>
+<li><a href="https://www.airnow.gov/">Air quality data (AirNow)</a> — EPA Outdoor Air Quality Data</li>
+<li><a href="https://ads.atmosphere.copernicus.eu/datasets/cams-global-reanalysis-eac4?tab=overview">EAC4</a> — ECMWF Atmospheric Composition Reanalysis 4</li>
+</ul>
+</section>
+<section id="healthcare-data" class="level3">
+<h3 class="anchored" data-anchor-id="healthcare-data">Healthcare data</h3>
+<ul>
+<li><a href="https://www.vhi.org/apcd/">All-Payer Claims Database (APCD)</a> — Virginia Health Information (VHI)</li>
+</ul>
+</section>
+<section id="socioeconomic-and-social-vulnerability-factors" class="level3">
+<h3 class="anchored" data-anchor-id="socioeconomic-and-social-vulnerability-factors">Socioeconomic and social vulnerability factors</h3>
+<ul>
+<li><a href="https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html">Social Vulnerability Index (SVI)</a> — CDC/ATSDR SVI Data and Documentation</li>
+<li><a href="https://www.neighborhoodatlas.medicine.wisc.edu/">Area Deprivation Index (ADI)</a> — Neighborhood Atlas</li>
+<li><a href="https://www.cdc.gov/nchs/data-analysis-tools/urban-rural.html">NCHS Urban–Rural Classification Scheme</a> — National Center for Health Statistics (CDC)</li>
+<li><a href="https://www.graham-center.org/maps-data-tools/social-deprivation-index.html">Social Deprivation Index (SDI)</a> — Robert Graham Center</li>
+</ul>
+</section>
+<section id="geographic-and-spatial-data" class="level3">
+<h3 class="anchored" data-anchor-id="geographic-and-spatial-data">Geographic and spatial data</h3>
+<ul>
+<li><a href="https://www.census.gov/cgi-bin/geo/shapefiles/index.php?year=2020&amp;layergroup=ZIP%20Code%20Tabulation%20Areas">US ZIP Code Tabulation Area (ZCTA) shapefiles</a> — U.S. Census Bureau: 2020 TIGER/Line Shapefiles</li>
+<li><a href="https://www.arcgis.com/home/item.html?id=c455b5fdb90f4734b9dda689f5cdf802">US ZCTA boundaries (GIS)</a> — ArcGIS item</li>
+<li><a href="https://www.arcgis.com/home/item.html?id=5f31109b46d541da86119bd4cf213848">US ZIP code boundaries (GIS)</a> — ArcGIS item</li>
+<li><a href="https://cran.r-project.org/web/packages/zipcodeR/index.html">US ZIP code tools for R</a> — zipcodeR package by <strong>Gavin Rozzi</strong></li>
+<li><a href="https://data.hrsa.gov/DataDownload/GeoCareNavigator/ZIP%20Code%20to%20ZCTA%20Crosswalk.xlsx">US ZIP Code–to–ZCTA crosswalk</a> — HRSA data download (Excel)</li>
+</ul>
+</section>
+<section id="population-data" class="level3">
+<h3 class="anchored" data-anchor-id="population-data">Population data</h3>
+<ul>
+<li>Gridded Population of the World (GPW) — <a href="https://www.earthdata.nasa.gov/data/projects/gpw">NASA Earthdata: GPW project</a> | <a href="https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-gpwv4-popcount-r11-4.11">GPWv4 Population Count, Revision 11</a></li>
+<li><a href="https://earth.gov/ghgcenter/data-catalog/sedac-popdensity-yeargrid5yr-v4.11">Gridded Population Density</a> — NASA Earthdata / Global Human Greenhouse Gas Emissions and Removals Project data catalog</li>
+</ul>
+</section>
+<section id="other-sources" class="level3">
+<h3 class="anchored" data-anchor-id="other-sources">Other sources</h3>
+<ul>
+<li><a href="https://github.com/toddrjones/datasets" target="_blank">Free Datasets for Social Science and Economics Research</a> by <em>Todd R. Jones</em>.</li>
+</ul>
+<hr>
+<p><a href="../blog.html">← Back to all blog posts</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>other</category>
+  <guid>https://lehuynh.rbind.io/blog/data-collection.html</guid>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
+  <media:content url="https://lehuynh.rbind.io/static/img/flower.jpeg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>bookmark collection</title>
   <link>https://lehuynh.rbind.io/blog/bookmark-collection.html</link>
@@ -97,7 +165,7 @@
  ]]></description>
   <category>other</category>
   <guid>https://lehuynh.rbind.io/blog/bookmark-collection.html</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/source.png" medium="image" type="image/png" height="149" width="144"/>
 </item>
 <item>
@@ -549,7 +617,7 @@ font-style: inherit;">"black"</span>)</span></code></pre></div></div>
   <category>R</category>
   <category>map</category>
   <guid>https://lehuynh.rbind.io/blog/viz-map-terrain/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/blog/viz-map-terrain/map-terrain-shadow.png" medium="image" type="image/png" height="151" width="144"/>
 </item>
 <item>
@@ -1309,7 +1377,7 @@ font-style: inherit;">"white"</span>)</span></code></pre></div></div>
   <category>R</category>
   <category>map</category>
   <guid>https://lehuynh.rbind.io/blog/viz-map-elevation/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/blog/viz-map-elevation/map_elevation_shadow.png" medium="image" type="image/png" height="158" width="144"/>
 </item>
 <item>
@@ -1830,7 +1898,7 @@ font-style: inherit;"># classic nautical compass rose</span></span>
   <category>R</category>
   <category>map</category>
   <guid>https://lehuynh.rbind.io/blog/tips-arrow_scale_bar_in_map.html</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/map_arrow_scale_bar.png" medium="image" type="image/png" height="100" width="144"/>
 </item>
 <item>
@@ -2018,7 +2086,7 @@ font-style: inherit;">"tiny_piece_of_the_monster_02.pdf"</span>)</span></code></
   <category>tips</category>
   <category>R</category>
   <guid>https://lehuynh.rbind.io/blog/tips-pdftools.html</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/tips.png" medium="image" type="image/png" height="100" width="144"/>
 </item>
 <item>
@@ -2175,7 +2243,7 @@ font-style: inherit;">120</span>)</span></code></pre></div></div>
   <category>tips</category>
   <category>R</category>
   <guid>https://lehuynh.rbind.io/blog/tips-ggsave-elsevier/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/tips.png" medium="image" type="image/png" height="100" width="144"/>
 </item>
 <item>
@@ -2265,7 +2333,7 @@ font-style: inherit;">"le-huynh/lehuynh"</span>)</span></code></pre></div></div>
   <category>R-package</category>
   <category>R</category>
   <guid>https://lehuynh.rbind.io/blog/lehuynh_CRAN.html</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/r_code/package_lehuynh/lehuynh.png" medium="image" type="image/png" height="167" width="144"/>
 </item>
 <item>
@@ -2313,7 +2381,7 @@ An example of RStudio built-in nippet
   <category>tips</category>
   <category>R</category>
   <guid>https://lehuynh.rbind.io/blog/tips-r-snippet/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/tips.png" medium="image" type="image/png" height="100" width="144"/>
 </item>
 <item>
@@ -2366,7 +2434,7 @@ An example of RStudio built-in nippet
  ]]></description>
   <category>tips</category>
   <guid>https://lehuynh.rbind.io/blog/tips-hugo-creative-portfolio-theme-fit-screen/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/tips.png" medium="image" type="image/png" height="100" width="144"/>
 </item>
 <item>
@@ -2424,7 +2492,7 @@ font-style: inherit;">#&gt; Refer to functions with dplyr::fun()</span></span></
   <category>R</category>
   <category>R-package</category>
   <guid>https://lehuynh.rbind.io/blog/warning-imports-not-declared-from-package-name.html</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/warning_red.png" medium="image" type="image/png" height="102" width="144"/>
 </item>
 <item>
@@ -2488,7 +2556,7 @@ font-style: inherit;">"value2"</span>))</span></code></pre></div></div>
   <category>R</category>
   <category>R-package</category>
   <guid>https://lehuynh.rbind.io/blog/tips-Rpackage-undefined-global-variables.html</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/tips.png" medium="image" type="image/png" height="100" width="144"/>
 </item>
 <item>
@@ -2519,7 +2587,7 @@ font-style: inherit;">"value2"</span>))</span></code></pre></div></div>
  ]]></description>
   <category>tips</category>
   <guid>https://lehuynh.rbind.io/blog/tips-download-specific-folder-github.html</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/tips.png" medium="image" type="image/png" height="100" width="144"/>
 </item>
 <item>
@@ -2584,7 +2652,7 @@ font-style: inherit;">FALSE</span>)</span></code></pre></div></div>
   <category>R</category>
   <category>map</category>
   <guid>https://lehuynh.rbind.io/blog/tips-api-stadia-map.html</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/tips.png" medium="image" type="image/png" height="100" width="144"/>
 </item>
 <item>
@@ -2650,7 +2718,7 @@ Big thanks to <a href="https://huynhvu.com/" target="_blank">Dr.&nbsp;Huynh Vu</
   <category>error</category>
   <category>R</category>
   <guid>https://lehuynh.rbind.io/blog/error-csv-parse-error.html</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:50 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:40:54 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/static/img/error.png" medium="image" type="image/png" height="123" width="144"/>
 </item>
 </channel>

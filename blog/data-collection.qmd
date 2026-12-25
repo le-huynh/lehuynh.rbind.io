@@ -1,0 +1,50 @@
+---
+title: "data collection"
+description: "public datasets i’ve found useful"
+slug: data-collection
+categories: [other]
+image: ../static/img/flower.jpeg
+order: 1
+---
+
+A collection of public data sources for environmental exposures, climate, air quality, social vulnerability, healthcare, and population characteristics.  
+
+<hr>
+
+### Environmental factors
+
+- [Station data (ASOS)](https://mesonet.agron.iastate.edu/request/download.phtml?network=AWOS) — Iowa Environmental Mesonet: ASOS/AWOS data download
+- [ERA5-Land](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land?tab=overview) — Copernicus Climate Data Store
+- [Air quality data (AirNow)](https://www.airnow.gov/) — EPA Outdoor Air Quality Data
+- [EAC4](https://ads.atmosphere.copernicus.eu/datasets/cams-global-reanalysis-eac4?tab=overview) — ECMWF Atmospheric Composition Reanalysis 4
+
+### Healthcare data
+
+- [All-Payer Claims Database (APCD)](https://www.vhi.org/apcd/) — Virginia Health Information (VHI)
+
+### Socioeconomic and social vulnerability factors
+
+- [Social Vulnerability Index (SVI)](https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html) — CDC/ATSDR SVI Data and Documentation
+- [Area Deprivation Index (ADI)](https://www.neighborhoodatlas.medicine.wisc.edu/) — Neighborhood Atlas
+- [NCHS Urban–Rural Classification Scheme](https://www.cdc.gov/nchs/data-analysis-tools/urban-rural.html) — National Center for Health Statistics (CDC)
+- [Social Deprivation Index (SDI)](https://www.graham-center.org/maps-data-tools/social-deprivation-index.html) — Robert Graham Center
+
+### Geographic and spatial data
+
+- [US ZIP Code Tabulation Area (ZCTA) shapefiles](https://www.census.gov/cgi-bin/geo/shapefiles/index.php?year=2020&layergroup=ZIP%20Code%20Tabulation%20Areas) — U.S. Census Bureau: 2020 TIGER/Line Shapefiles
+- [US ZCTA boundaries (GIS)](https://www.arcgis.com/home/item.html?id=c455b5fdb90f4734b9dda689f5cdf802) — ArcGIS item
+- [US ZIP code boundaries (GIS)](https://www.arcgis.com/home/item.html?id=5f31109b46d541da86119bd4cf213848) — ArcGIS item
+- [US ZIP code tools for R](https://cran.r-project.org/web/packages/zipcodeR/index.html) — zipcodeR package by __Gavin Rozzi__
+- [US ZIP Code–to–ZCTA crosswalk](https://data.hrsa.gov/DataDownload/GeoCareNavigator/ZIP%20Code%20to%20ZCTA%20Crosswalk.xlsx) — HRSA data download (Excel)
+
+### Population data
+
+- Gridded Population of the World (GPW) — [NASA Earthdata: GPW project](https://www.earthdata.nasa.gov/data/projects/gpw) | [GPWv4 Population Count, Revision 11](https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-gpwv4-popcount-r11-4.11)
+- [Gridded Population Density](https://earth.gov/ghgcenter/data-catalog/sedac-popdensity-yeargrid5yr-v4.11) — NASA Earthdata / Global Human Greenhouse Gas Emissions and Removals Project data catalog
+
+### Other sources 
+* [Free Datasets for Social Science and Economics Research](https://github.com/toddrjones/datasets){target=_blank} by _Todd R. Jones_.  
+
+---
+
+[← Back to all blog posts](/blog.qmd)

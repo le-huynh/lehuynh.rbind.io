@@ -1,5 +1,5 @@
 ---
-title: "Bayesian predictive model for toxic cyanobacteria occurrence from eutrophication and climate data"
+title: "Bayesian predictive modeling of toxic cyanobacteria dynamics under climate & nutrient stress"
 description: "Bayesian model addressed zero-inflation issue in cyanobacterial data"
 image: proj_cyano_who.png
 order: 2

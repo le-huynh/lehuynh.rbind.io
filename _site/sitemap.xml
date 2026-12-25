@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://lehuynh.rbind.io/project/proj_greenspace/index.html</loc>
-    <lastmod>2026-10-12T22:46:10.713Z</lastmod>
+    <lastmod>2026-12-25T04:21:10.755Z</lastmod>
   </url>
   <url>
     <loc>https://lehuynh.rbind.io/project/proj_chva/index.html</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://lehuynh.rbind.io/project/cheatsheet_vi_translation/index.html</loc>
-    <lastmod>2026-10-12T22:37:03.865Z</lastmod>
+    <lastmod>2026-12-25T04:21:51.203Z</lastmod>
   </url>
   <url>
     <loc>https://lehuynh.rbind.io/blog/tips-pdftools.html</loc>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://lehuynh.rbind.io/project/proj_cyano/index.html</loc>
-    <lastmod>2026-10-28T18:39:10.204Z</lastmod>
+    <lastmod>2026-12-25T04:20:33.367Z</lastmod>
   </url>
   <url>
     <loc>https://lehuynh.rbind.io/project/proj_kmgbf_01/index.html</loc>
@@ -127,5 +127,9 @@
   <url>
     <loc>https://lehuynh.rbind.io/r_code.html</loc>
     <lastmod>2026-10-28T18:55:28.405Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lehuynh.rbind.io/blog/data-collection.html</loc>
+    <lastmod>2026-12-25T04:40:29.261Z</lastmod>
   </url>
 </urlset>

@@ -9,8 +9,8 @@
 <link>https://lehuynh.rbind.io/projects.html</link>
 <atom:link href="https://lehuynh.rbind.io/projects.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.10.18</generator>
-<lastBuildDate>Fri, 30 Oct 2026 17:27:51 GMT</lastBuildDate>
+<generator>quarto-1.10.19</generator>
+<lastBuildDate>Fri, 25 Dec 2026 04:21:55 GMT</lastBuildDate>
 <item>
   <title>Climate and Health in Virginia</title>
   <link>https://lehuynh.rbind.io/project/proj_chva/</link>
@@ -235,11 +235,11 @@
 
  ]]></description>
   <guid>https://lehuynh.rbind.io/project/proj_chva/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:51 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:21:55 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/project/proj_chva/va_health_region.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
-  <title>Does Urban Green Space Mitigate Emergency Department Cases During Heat Waves?</title>
+  <title>Does urban green space mitigate emergency department cases during heat waves?</title>
   <link>https://lehuynh.rbind.io/project/proj_greenspace/</link>
   <description><![CDATA[ 
 
@@ -269,7 +269,7 @@
 
  ]]></description>
   <guid>https://lehuynh.rbind.io/project/proj_greenspace/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:51 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:21:55 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/project/proj_greenspace/ric_msa.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -339,7 +339,7 @@
 
  ]]></description>
   <guid>https://lehuynh.rbind.io/project/proj_kmgbf_01/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:51 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:21:55 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/project/proj_kmgbf_01/fig_02.png" medium="image" type="image/png" height="77" width="144"/>
 </item>
 <item>
@@ -400,11 +400,11 @@
 
  ]]></description>
   <guid>https://lehuynh.rbind.io/project/proj_npsle/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:51 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:21:55 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/project/proj_npsle/proj_npsle_cutoff.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 <item>
-  <title>Bayesian predictive model for toxic cyanobacteria occurrence from eutrophication and climate data</title>
+  <title>Bayesian predictive modeling of toxic cyanobacteria dynamics under climate &amp; nutrient stress</title>
   <link>https://lehuynh.rbind.io/project/proj_cyano/</link>
   <description><![CDATA[ 
 
@@ -433,7 +433,7 @@
 
  ]]></description>
   <guid>https://lehuynh.rbind.io/project/proj_cyano/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:51 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:21:55 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/project/proj_cyano/proj_cyano_who.png" medium="image" type="image/png" height="121" width="144"/>
 </item>
 <item>
@@ -488,11 +488,11 @@
 
  ]]></description>
   <guid>https://lehuynh.rbind.io/project/proj_aml/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:51 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:21:55 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/project/proj_aml/proj_aml_volcano.png" medium="image" type="image/png" height="154" width="144"/>
 </item>
 <item>
-  <title>Unlocking R’s Power</title>
+  <title>Unlocking R’s power</title>
   <link>https://lehuynh.rbind.io/project/cheatsheet_vi_translation/</link>
   <description><![CDATA[ 
 
@@ -524,7 +524,7 @@
 
  ]]></description>
   <guid>https://lehuynh.rbind.io/project/cheatsheet_vi_translation/</guid>
-  <pubDate>Fri, 30 Oct 2026 17:27:51 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 04:21:55 GMT</pubDate>
   <media:content url="https://lehuynh.rbind.io/project/cheatsheet_vi_translation/proj_cheatsheet_cover.png" medium="image" type="image/png" height="83" width="144"/>
 </item>
 </channel>
